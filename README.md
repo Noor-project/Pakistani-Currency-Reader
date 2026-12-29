@@ -126,9 +126,9 @@ To retrain, put the images in `currency_split_grouped/{train,val,test}/<class>/`
 
 | Member | Work |
 |---|---|
-| Member A *(add name)* | Data preparation and external test |
+| **Minahal Fatima** (23-NTU-CS-1050) | Data preparation and external test |
 | **Noor Fatima** (23-NTU-CS-1083) | Models |
-| Member C *(add name)* | App and agent |
+| **Khadija Seemab** (23-NTU-CS-1041) | App and agent |
 
 <div align="center">
 
