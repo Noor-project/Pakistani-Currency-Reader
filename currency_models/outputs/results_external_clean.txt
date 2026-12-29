@@ -1,0 +1,18 @@
+Scored on: external_clean (28 images)
+Threshold: 0.70
+
+SVM
+  accuracy: 0.2857
+  macro F1: 0.2635
+  wrong-value rate, no threshold: 0.5714
+  CPU time per image: 27 ms
+  recall: 10=1.000, 20=0.333, 50=0.000, 100=0.500, 500=0.286, 1000=0.000, 5000=0.200
+
+MobileNetV3
+  accuracy: 0.7500
+  macro F1: 0.7357
+  wrong-value rate, no threshold: 0.2500
+  CPU time per image: 1393 ms
+  recall: 10=1.000, 20=0.667, 50=1.000, 100=0.833, 500=0.429, 1000=0.750, 5000=1.000
+  wrong-value rate at threshold: 0.2143
+  retake rate at threshold: 0.0357

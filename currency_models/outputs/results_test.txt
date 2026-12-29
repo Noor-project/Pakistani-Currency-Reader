@@ -1,0 +1,18 @@
+Scored on: test (584 images)
+Threshold: 0.70
+
+SVM
+  accuracy: 0.5839
+  macro F1: 0.5995
+  wrong-value rate, no threshold: 0.4024
+  CPU time per image: 19 ms
+  recall: 10=0.488, 20=0.440, 50=0.699, 100=0.735, 500=0.544, 1000=0.535, 5000=0.494, not_a_note=0.857
+
+MobileNetV3
+  accuracy: 0.9658
+  macro F1: 0.9663
+  wrong-value rate, no threshold: 0.0342
+  CPU time per image: 1395 ms
+  recall: 10=0.951, 20=0.987, 50=0.945, 100=0.976, 500=0.987, 1000=0.901, 5000=1.000, not_a_note=0.976
+  wrong-value rate at threshold: 0.0171
+  retake rate at threshold: 0.0548

@@ -1,0 +1,8 @@
+file,true,predicted,confidence
+external_clean\20\000_17679021L_jpg.rf.62bdf8ba94315623f66c3ae7677bd97f.jpg,20,100,0.725
+external_clean\100\IMG_20181011_183815_jpg.rf.d9c4f7d483061f64dd33b1b69b90ebb2.jpg,100,10,0.753
+external_clean\500\20260720_115812_jpg.rf.284027cd7f3d57c6d6607c8abfaf958d.jpg,500,50,0.745
+external_clean\500\20260720_115814_jpg.rf.f3add4f1e02add81087f78c32a70ff8f.jpg,500,50,0.729
+external_clean\500\20260720_115819_jpg.rf.79ee3bba148c7908fe2dddbda00febfc.jpg,500,50,0.520
+external_clean\500\20260720_115846_jpg.rf.0c80faf769401bee4dea47daffefeb5f.jpg,500,1000,0.753
+external_clean\1000\IMG-20181012-WA0104_jpg.rf.22073ae06c75320c7fe3e3a41224c93c.jpg,1000,50,0.900

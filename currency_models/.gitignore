@@ -1,0 +1,6 @@
+.venv/
+currency_split_grouped/
+__pycache__/
+outputs/svm.joblib
+external/
+external_clean/
