@@ -18,7 +18,15 @@
 
 ---
 
-## 🧠 Models
+## 🧠 How it works
+
+```mermaid
+flowchart LR
+    A[📷 Photo] --> B[Resize to 224×224] --> C[MobileNetV3]
+    C --> D{Note, with confidence ≥ 0.70?}
+    D -- Yes --> E[Return value]
+    D -- No --> F[Ask for retake]
+```
 
 | | Model | Role |
 |---|---|---|
@@ -118,9 +126,9 @@ To retrain, put the images in `currency_split_grouped/{train,val,test}/<class>/`
 
 | Member | Work |
 |---|---|
-| Minahal Fatima (23-NTU-CS-1050), Member A | Data preparation and external test |
-| **Noor Fatima** (23-NTU-CS-1083), Member B | Models |
-| Khadija Seemab (23-NTU-CS-1041), Member C | App and agent |
+| Minahal Fatima (23-NTU-CS-1050) | Data preparation and external test |
+| **Noor Fatima** (23-NTU-CS-1083) | Models |
+| Khadija Seemab (23-NTU-CS-1041) | App and agent |
 
 <div align="center">
 
