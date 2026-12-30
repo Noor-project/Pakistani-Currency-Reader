@@ -13,8 +13,6 @@
 
 </div>
 
-> ⚠️ **Prototype only. Do not rely on it for real money.**
-> It has not been tested with blind users and does not detect fake notes.
 
 ---
 
