@@ -1,0 +1,20 @@
+﻿image_1,class_1,image_2,class_2,hash_distance,match_type
+currency_organized\10\10_back__IMG20211230001002.jpg,10,currency_organized\10\10_back__IMG20211230001004.jpg,10,2,Possible near-duplicate
+currency_organized\10\10_front__IMG20211228230906.jpg,10,currency_organized\10\10_front__IMG20211228230908.jpg,10,4,Possible near-duplicate
+currency_organized\10\10_front__IMG20211230000312.jpg,10,currency_organized\10\10_front__IMG20211230000317.jpg,10,4,Possible near-duplicate
+currency_organized\10\10_front__IMG20220215121925.jpg,10,currency_organized\100\100_back__IMG20220212164112.jpg,100,4,Possible near-duplicate
+currency_organized\100\100_back__IMG20211229003133.jpg,100,currency_organized\100\100_back__IMG20211229003135.jpg,100,0,Exact perceptual hash
+currency_organized\100\100_front__IMG20211228215601.jpg,100,currency_organized\100\100_front__IMG20211228215603.jpg,100,0,Exact perceptual hash
+currency_organized\100\100_front__IMG20211228215830.jpg,100,currency_organized\100\100_front__IMG20211228215833.jpg,100,4,Possible near-duplicate
+currency_organized\100\100_front__IMG20220218163702.jpg,100,currency_organized\500\500_front__IMG20220218161600.jpg,500,4,Possible near-duplicate
+currency_organized\1000\1000_back__IMG20211228225551.jpg,1000,currency_organized\500\500_back__IMG20211228224818.jpg,500,4,Possible near-duplicate
+currency_organized\20\20_back__IMG20211228115555.jpg,20,currency_organized\20\20_back__IMG20211228115558.jpg,20,4,Possible near-duplicate
+currency_organized\20\20_back__IMG20211228120043.jpg,20,currency_organized\20\20_back__IMG20211228120047.jpg,20,4,Possible near-duplicate
+currency_organized\20\20_front__IMG20211228221526.jpg,20,currency_organized\20\20_front__IMG20211228221528.jpg,20,2,Possible near-duplicate
+currency_organized\50\50_front__IMG20220212164609.jpg,50,currency_organized\50\50_front__IMG20220212164611.jpg,50,2,Possible near-duplicate
+currency_organized\500\500_front__IMG20211228122302.jpg,500,currency_organized\500\500_front__IMG20211228122304.jpg,500,2,Possible near-duplicate
+currency_organized\5000\5000_back__IMG20211228013534.jpg,5000,currency_organized\5000\5000_back__IMG20211228013536.jpg,5000,4,Possible near-duplicate
+currency_organized\5000\5000_front__IMG20211228013742.jpg,5000,currency_organized\5000\5000_front__IMG20211228013744.jpg,5000,2,Possible near-duplicate
+currency_organized\5000\5000_front__IMG20220209121612.jpg,5000,currency_organized\5000\5000_front__IMG20220209121614.jpg,5000,4,Possible near-duplicate
+currency_organized\not_a_note\others__IMG20230526152112_01.jpg,not_a_note,currency_organized\not_a_note\others__IMG_20230526_152251.jpg,not_a_note,0,Exact perceptual hash
+currency_organized\not_a_note\others__IMG20230526152431.jpg,not_a_note,currency_organized\not_a_note\others__IMG20230526152453_01.jpg,not_a_note,0,Exact perceptual hash
