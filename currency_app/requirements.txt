@@ -1,0 +1,6 @@
+streamlit>=1.52
+gTTS>=2.5
+groq>=1.0
+onnxruntime>=1.20
+numpy>=2.0
+pillow>=11.0

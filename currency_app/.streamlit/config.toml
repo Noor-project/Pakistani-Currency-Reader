@@ -1,0 +1,41 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#12312A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF0ED"
+textColor = "#0E211C"
+borderColor = "#5C726B"
+font = "Atkinson, sans-serif"
+headingFont = "Bricolage, sans-serif"
+baseFontSize = 18
+baseRadius = "6px"
+buttonRadius = "6px"
+
+[[theme.fontFaces]]
+family = "Atkinson"
+url = "app/static/atkinson-hyperlegible-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Atkinson"
+url = "app/static/atkinson-hyperlegible-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Bricolage"
+url = "app/static/bricolage-grotesque-latin-wght-normal.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Nastaliq"
+url = "app/static/noto-nastaliq-urdu-arabic-wght-normal.woff2"
+weight = "400 700"
